@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ziad Awad Ahmed's backend software engineering portfolio.">
+  <title>Ziad Awad Ahmed | Backend Software Engineer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #17263a;
+      background: #f3f6fa;
+      line-height: 1.6;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    .wrap {
+      width: min(54rem, calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    header {
+      background: #14253d;
+      color: #fff;
+      padding-block: 3rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+    }
+
+    .role {
+      margin: 0.75rem 0 1.25rem;
+      color: #dae5f2;
+    }
+
+    nav,
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    a {
+      color: #00695f;
+      font-weight: 650;
+      text-underline-offset: 0.18em;
+    }
+
+    header a {
+      color: #a9f1e3;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    main {
+      padding-block: 0.5rem 3rem;
+    }
+
+    section {
+      margin-top: 2rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    article {
+      margin-bottom: 1rem;
+      padding: 1.25rem;
+      background: #fff;
+      border: 1px solid #d9e2ec;
+      border-left: 4px solid #008578;
+      border-radius: 0.5rem;
+    }
+
+    .project-links {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li + li {
+      margin-top: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Ziad Awad Ahmed</h1>
+      <p class="role">Backend Software Engineer · Cairo, Egypt</p>
+      <nav aria-label="Contact and profiles">
+        <a href="https://github.com/Ziad-Awad-cpu">GitHub</a>
+        <a href="https://www.linkedin.com/in/ziad-awad-554365295/">LinkedIn</a>
+        <a href="mailto:YOUR-EMAIL">Email</a>
+        <a href="/ziad-awad-ahmed-cv.pdf">CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>I’m a software engineering graduate focused on backend APIs, service
+        integrations, and automation. I build with C# and .NET, and I’ve used
+        Python in supply chain operations to automate recurring work.</p>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected projects</h2>
+
+      <article>
+        <h3>Scalable Ecommerce Backend</h3>
+        <p>I built a .NET backend for checkout and order cancellation with
+          YARP, Keycloak, PostgreSQL, and RabbitMQ. Retrying checkout with
+          the same quote ID resumes the existing order. I tested the full
+          flow from a fresh clone and verified that cancellation released
+          stock and delivered an email to Mailpit.</p>
+        <p class="project-links">
+          <a href="/scalable-ecommerce/">Read the ecommerce case study</a>
+          <a href="https://github.com/Ziad-Awad-cpu/scalable-ecommerce">
+            View ecommerce source code
+          </a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Movie Reservation System</h3>
+        <p>I built a Node.js and Express backend for browsing showtimes,
+          reserving seats, and cancelling bookings. The project uses
+          PostgreSQL with Sequelize and JWT authentication, with separate
+          permissions for customers and admins.</p>
+        <p class="project-links">
+          <a href="https://github.com/Ziad-Awad-cpu/Movie_Reservation_System">
+            View Movie Reservation source code
+          </a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Broadcast Server</h3>
+        <p>I built a command-line WebSocket server in Node.js that
+          broadcasts messages to connected clients in real time. It
+          supports usernames, timestamps, and graceful shutdown.</p>
+        <p class="project-links">
+          <a href="https://github.com/Ziad-Awad-cpu/Broadcast-Server">
+            View Broadcast Server source code
+          </a>
+        </p>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <ul>
+        <li><strong>Languages:</strong> C#, Python, JavaScript, SQL</li>
+        <li><strong>Backend:</strong> ASP.NET Core, Node.js, Express, REST APIs, WebSockets</li>
+        <li><strong>Data and messaging:</strong> PostgreSQL, Entity Framework Core, RabbitMQ</li>
+        <li><strong>Tools and authentication:</strong> Docker, Git, Postman, Keycloak, JWT</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="achievements">
+      <h2 id="achievements">Achievements</h2>
+      <ul>
+        <li>Built 17 automation scripts and integrations in my supply chain role,
+          saving an estimated 40 hours of manual work per week.</li>
+        <li>Built an internal support ticketing application used by 10 employees.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
