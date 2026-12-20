@@ -7,7 +7,7 @@ title: Ziad | Backend Software Engineer
 
 I build backend APIs and workflows with .NET, PostgreSQL, and Docker.
 
-## Scalable Ecommerce Backend
+## [Scalable Ecommerce Backend](/scalable-ecommerce/)
 
 I built a .NET backend for checkout and order cancellation. It uses YARP as the API gateway, Keycloak for authentication, PostgreSQL for data, and RabbitMQ for cancellation events.
 
